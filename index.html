@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Web Developer</title>
+    <style>
+        :root {
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+            --primary-color: #0b3d91;
+            --card-bg: #ffffff;
+            --shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        /* --- Header --- */
+        .header {
+            text-align: center;
+            padding: 4rem 0 2rem 0;
+        }
+        .header h1 {
+            font-size: 3rem;
+            margin: 0;
+            color: var(--primary-color);
+        }
+        .header p {
+            font-size: 1.25rem;
+            color: #555;
+        }
+        /* --- Links --- */
+        .links {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .links a {
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            color: var(--primary-color);
+            margin: 0 1rem;
+            padding: 0.5rem 1rem;
+            border: 2px solid var(--primary-color);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        .links a:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        /* --- Sections --- */
+        .section {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow);
+        }
+        .section h2 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            border-bottom: 2px solid #eee;
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+        /* --- Projects --- */
+        .project-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 1.5rem;
+        }
+        .project-card h3 {
+            font-size: 1.5rem;
+            margin-top: 0;
+        }
+        .project-links a {
+            text-decoration: none;
+            font-weight: 600;
+            color: white;
+            background-color: var(--primary-color);
+            padding: 0.6rem 1.2rem;
+            border-radius: 8px;
+            margin-right: 1rem;
+            transition: background-color 0.3s ease;
+        }
+        .project-links a:hover {
+            background-color: #082a63;
+        }
+        /* --- Skills --- */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            padding: 0;
+            list-style: none;
+        }
+        .skills-list li {
+            font-weight: 500;
+            background-color: #eee;
+            color: #444;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+        }
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- --- 1. HEADER --- -->
+        <header class="header">
+            <!-- !!! UPDATE THIS !!! -->
+            <h1>Harsh Gahlot</h1>
+            <p>Software Developer</p>
+        </header>
+
+        <!-- --- 2. LINKS --- -->
+        <section class="links">
+            <!-- !!! UPDATE THESE 'href' LINKS !!! -->
+            <a href="https://github.com/HarshG01001" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/harsh-gahlot-718961257/" target="_blank">LinkedIn</a>
+            <!-- <a href="your-resume.pdf" target="_blank">My Resume</a> -->
+        </section>
+
+        <!-- --- 3. ABOUT ME --- -->
+        <section class="section">
+            <h2>About Me</h2>
+            <!-- !!! UPDATE THIS !!! -->
+            <p>
+                I am a passionate and motivated developer, recently completing the Software Development Internship at Agnirva Space Program. 
+                I have a strong foundation in web development fundamentals and am skilled in building full-stack applications from the ground up, 
+                including front-end interactivity, back-end API management, and cloud deployment.
+            </p>
+        </section>
+
+        <!-- --- 4. PROJECTS (Most Important!) --- -->
+        <section class="section">
+            <h2>Projects</h2>
+            <div class="project-card">
+                <h3>AstroAlert: Natural Event Monitor</h3>
+                <p>
+                    My capstone project for the Agnirva internship. A full-stack web application that tracks and 
+                    visualizes global natural events in real-time. It features an interactive map and a dynamic
+                    list of events fetched directly from NASA's EONET API.
+                </p>
+                <div class="project-links">
+                    <!-- !!! UPDATE THESE 'href' LINKS !!! -->
+                    <a href="https://astro-alert-fullstack.onrender.com/" target="_blank">Live Demo</a>
+                    <a href="https://github.com/HarshG01001/Astro-Alert-Fullstack" target="_blank">View Code</a>
+                </div>
+            </div>
+            <!-- You can copy/paste the 'project-card' div to add more projects -->
+        </section>
+
+        <!-- --- 5. SKILLS --- -->
+        <section class="section">
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <!-- Add/Remove skills from your internship -->
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript (ES6+)</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>REST APIs</li>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>Cloud Deployment (Render)</li>
+                <li>Problem Solving</li>
+            </ul>
+        </section>
+
+        <!-- --- FOOTER --- -->
+        <footer>
+            <!-- !!! UPDATE THIS !!! -->
+            <p>&copy; 2025 Harsh [Your Last Name]</p>
+        </footer>
+    </div>
+
+</body>
+</html>
+```
